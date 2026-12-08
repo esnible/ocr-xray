@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+*.ocr.pdf
+*.ocr-compare.pdf
